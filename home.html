@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <main class="flex justify-center">
+
+    <div class="mockup-phone ">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display  bg-white">
+
+            <!-- Balance -->
+
+            <div class="flex justify-center mt-8">
+            <div class="stats shadow-lg">
+                <div class="stat">
+                    <div id="total-balance" class="stat-value">89400</div>
+                    <div class="stat-desc">Total Balance</div>
+                </div>
+            </div>
+            </div>
+        <!-- Divider -->
+        <div class="divider "></div>
+
+        <!-- balance Button -->
+
+        <div class="bg-white p-6 flex justify-around">
+            
+            <button id="show-add-money" class="btn btn-neutral btn-outline">Add Money</button>
+            
+            <button id="show-cashout" class="btn btn-neutral btn-outline">Cashout</button>
+
+
+        </div>
+
+        <!-- Divider -->
+        <div class="divider "></div>
+
+        <!-- Add money Field -->
+
+        <div id="add-money-card" class="card bg-base-100 w-full max-w-sm shrink-0 ">
+    <div class="card-body">
+        <fieldset class="fieldset">
+            <label class="label">Input Amount</label>
+            <input id="input-money" type="text" class="input" placeholder="Add Money" />
+            <label class="label">Your Pin</label>
+            <input id="pin" type="password" class="input" autocomplete="off" placeholder="Your Pin" />
+            <button id="btn-add-money" class="btn btn-neutral mt-4">Add Money</button>
+        </fieldset>
+    </div>
+</div>
+
+        <!-- Cashout Field -->
+
+        <div id="cashout-card" class="card bg-base-100 w-full max-w-sm shrink-0 hidden">
+    <div class="card-body">
+        <fieldset class="fieldset">
+            <label class="label">Cashout Amount</label>
+            <input id="cashout-amount" type="text" class="input" placeholder="Cashout Amount" />
+            <label class="label">Your Pin</label>
+            <input id="cashout-pin" type="password" class="input" autocomplete="off" placeholder="Your Pin" />
+            <button id="btn-cashout" class="btn btn-neutral mt-4">Cashout</button>
+        </fieldset>
+    </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider "></div>
+
+        <!-- Logout Button -->
+
+        <div class="flex justify-center mt-4 mb-4">
+            <button id="logout" class="btn btn-neutral btn-outline">Logout</button>
+
+        </div>
+    
+    </div>
+
+    </main>
+
+    <script src="add-money.js"></script>
+
+</body>
+</html>
